@@ -1,0 +1,42 @@
+[
+	{
+		"id" : 1,
+		"name" : "Data Analyst",
+		"flag" : 1
+	},
+	{
+		"id" : 2,
+		"name" : "Admin",
+		"flag" : 1
+	},
+	{
+		"id" : 3,
+		"name" : "Operator",
+		"flag" : 1
+	},
+	{
+		"id" : 4,
+		"name" : "User",
+		"flag" : 0
+	},
+	{
+		"id" : 6,
+		"name" : "Manager",
+		"flag" : 1
+	},
+	{
+		"id" : 7,
+		"name" : "console.log(\"Hello, World!\"); // Prints \"Hello, World!\" to the browser console.",
+		"flag" : 0
+	},
+	{
+		"id" : 8,
+		"name" : "ltscriptgtalertxltscriptgt HelloWorld",
+		"flag" : 0
+	},
+	{
+		"id" : 9,
+		"name" : "name    return Hello,   name      greetAlice le.logmessage   Hello, Alice",
+		"flag" : 0
+	}
+]

@@ -1,0 +1,15 @@
+flask
+flask-cors
+flask-mysql-connector
+bcrypt
+pyjwt
+flask
+flask-cors
+flask-wtf
+python-dotenv
+watchdog
+langchain
+langchain-community
+openai
+tqdm
+faiss-cpu
